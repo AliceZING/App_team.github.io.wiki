@@ -19,3 +19,8 @@
 - [前端产品仓库链接](https://github.com/AliceZING/App_team.github.io)
 
 - [CMS产品仓库链接](https://gitee.com/lin_shiying/app-design-week2)
+
+*** 
+1. 没有根据老师的意见把收藏改成购物车是因为我们认为收藏的东西绝大部分都是想买的东西，放在购物车的东西也不一定会立刻买（参照拼多多），所以我们认为这两个功能还是可以合并。
+2. 因为mrd放进gitee会违规，没有找到解决办法，大部分任务都是在github进行，所有的链接已经测试过都可以打开，但pages的响应时间会相对较长有些vpn也很难打开，请老师耐心等待
+3. MRD中图片有时无法显示是因为图片较大加载时间长  [MRD录屏链接](https://pan.baidu.com/s/1PvBr6v9JbOi2I5Mg9NOwag) 提取码：1234
